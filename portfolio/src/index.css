@@ -3,14 +3,14 @@
 @import 'tailwindcss';
 
 @theme inline {
- --color-background: #0e0e0e;
- --color-foreground: #f0ede8;
- --color-muted: #888888;
- --color-border: rgba(255,255,255,0.1);
- --color-accent: #d4f564;
- --color-card: #1a1a1a;
- --font-sans: 'Inter', sans-serif;
- --font-serif: 'Instrument Serif', serif;
+  --color-background: #0e0e0e;
+  --color-foreground: #f0ede8;
+  --color-muted: #888888;
+  --color-border: rgba(255,255,255,0.1);
+  --color-accent: #d4f564;
+  --color-card: #1a1a1a;
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Instrument Serif', serif;
 }
 
 html, body, #root {
@@ -21,10 +21,9 @@ html, body, #root {
   -webkit-font-smoothing: antialiased;
 }
 
-*{
+* {
   scrollbar-width: none;
 }
-
-*::-webkit-scrollbar{
+*::-webkit-scrollbar {
   display: none;
 }
