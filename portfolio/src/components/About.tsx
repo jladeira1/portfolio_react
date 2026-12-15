@@ -22,7 +22,7 @@ export function About() {
                         <span style={{
                             fontFamily:"'Instrument Serif', serif", 
                             fontStyle: "italic",
-                            fontWeight: 400
+                            fontWeight: 400,
                         }}>
                             de ponta a ponta
                         </span>
