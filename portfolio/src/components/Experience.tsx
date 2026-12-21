@@ -13,17 +13,18 @@ function AccordionItem({ exp, open, onToggle } : {
             setHeight(open && bodyRef.current ? bodyRef.current.scrollHeight : 0);
         }, [open]);
         return (
-        <div style={{ borderTop: "1px solid rgba(255,255,255,0.07" }}>
-            <button className="w-full flex items-start justify between py-5 text-left"
+        <div style={{ borderTop: "1px solid rgba(255,255,255,0.07)" }}>
+            <button className="w-full flex items-start justify-between py-5 text-left"
                 onClick={onToggle}
                 style={{ transition: "opacity 0.2s"}}
                 onMouseEnter={ e => (e.currentTarget.style.opacity = "0.75")}
                 onMouseLeave={ e => (e.currentTarget.style.opacity = "1")}
                 >
                 <div className="pr-4">
-                    <p className="tex-sm sm:text-base font-semibold" style={{ color : "#f0ede8"}}>
+                    <p className="text-sm sm:text-base font-semibold" style={{ color : "#f0ede8"}}>
                     {exp.role}
                     </p>
+                    <p className="text-xs sm:text-sm mt-0.5" style={{ color: "#666" }}>{exp.company}</p>
                 </div>
                 <span style={{
                     color: "#555", fontSize:20, lineHeight: 1, marginTop: 4, flexShrink: 0,
@@ -54,8 +55,8 @@ export function Experience() {
   const { ref, visible } = useFadeIn();
   return (
     <section id="experiencia" className="py-6 sm:py-10 px-5 sm:px-6" ref={ref as React.Ref<HTMLElement>}>
-        <GlassCard className="max-w-4x1 mx-auto p-6 sm:p-10 md:p-12">
-            <p className="text-xs tracking-widest uppercase mb-10" 
+        <GlassCard className="max-w-5xl mx-auto p-6 sm:p-10 md:p-12">
+            <p className="text-base tracking-widest uppercase mb-10" 
                 style={{
                     color: "#d4f564", letterSpacing: "0.18em",
                     opacity: visible ? 1:0, transition: "opacity 0.6s ease",

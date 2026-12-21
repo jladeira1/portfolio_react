@@ -6,17 +6,17 @@ export function About() {
     const { ref, visible } = useFadeIn();
     return (
         <section id="sobre" className="py-6 sm:py-10 px-5 sm:px-6" ref={ref as React.Ref<HTMLElement>}>
-            <GlassCard className="max-w-4x1 mx-auto grid md:grid-cols-2 gap-12 md:gap-16 items-start p-6 sm:p-10 md:p-12">
+            <GlassCard className="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 md:gap-16 items-start p-6 sm:p-10 md:p-12">
                 <div style={{
                     opacity: visible ? 1:0,
                     transform: visible ? "translateY(0)" : "translateY(32px)",
-                    transition: "opacity 0.7s ease 0.05s, transform 0.7s eae 0.05s",
+                    transition: "opacity 0.7s ease 0.05s, transform 0.7s ease 0.05s",
                 }}>
-                    <p className="text-xs tracking-widest uppercase mb-5" 
+                    <p className="text-base tracking-widest uppercase mb-5" 
                     style={{ color: "#d4f564", letterSpacing: "0.18em"}}>
                         Sobre
                     </p>
-                    <h2 className="text-2x1 sm:text-3x1 md:text-4x1 font-bold leading-snug mb-5" 
+                    <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold leading-snug mb-5" 
                     style={{color: "#f0ede8", letterSpacing: "-0.02em" }}>
                         Tecnologia Aplicada{" "} 
                         <span style={{
@@ -34,13 +34,13 @@ export function About() {
                         Graduado em Análise e Desenvolvimento de Sistema e com formação técnica e pós-graduações na área de TI, construí minha jornada aplicando tecnologia na automação de processos e análise de dados. Atuo como Desenvolvedor Full Stack focado no ecossistema C# / .NET e React, em constante aprimoramento em engenharia de software e Inteligência Artificial.
                     </p>
                 </div>
-                <div className="text-xs tracking-widest uppercase mb-5"
-                style={{
-                    color: "#555",
+                <div >
+                    <p className="text-xs tracking-widest uppercase mb-5"
+                    style={{
+                    color: "#aaa",
                     letterSpacing:"0.18em",
                     opacity: visible ? 1 : 0, transition: "opacity 0.6s ease 0.15s",
                 }}>
-                    <p>
                         Habilidades
                     </p>
                     <div className="flex flex-wrap gap-2">
@@ -49,10 +49,10 @@ export function About() {
                             style={{
                                 background: "rgba(255,255,255,0.06)",
                                 color: "#ccc",
-                                border:"1px solid rgba(255,255,255,0.1",
+                                border:"1px solid rgba(255,255,255,0.1)",
                                 opacity: visible ? 1 : 0,
                                 transform: visible ? "translateY(0)" : "translateY(10px)",
-                                transition: `opacity 0.5s ease ${0.2 + i *0.4}s, transform 0.5s ease ${0.2 + i *0.4}s, background 0.2s, color 0.2s, border-color 0.2s`,
+                                transition: `opacity 0.5s ease ${0.2 + i * 0.04}s, transform 0.5s ease ${0.2 + i *0.4}s, background 0.2s, color 0.2s, border-color 0.2s`,
                                 cursor: "default",
                             }}
 
